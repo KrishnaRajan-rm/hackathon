@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Portal — PowerPath AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div> Power<span>Path</span> AI</div>
+                <div class="role-label">Farmer Portal</div>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-section-title">PM-KUSUM</div>
+                <div class="nav-item active" data-section="assessment">
+                    <span class="nav-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01"/><path d="M16 15.5v.01"/><path d="M12 12v.01"/><path d="M11 17v.01"/><path d="M7 14v.01"/></svg></span>                    Needs Assessment
+                </div>
+                <div class="nav-item" data-section="schemes">
+                    <span class="nav-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>                    Scheme Finder
+                </div>
+                <div class="nav-section-title">Resources</div>
+                <div class="nav-item" data-section="vendors">
+                    <span class="nav-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></svg></span>                    Vendor Directory
+                </div>
+                <div class="nav-item" data-section="checklist">
+                    <span class="nav-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>                    Document Checklist
+                </div>
+                <div class="nav-section-title">Learn</div>
+                <div class="nav-item" data-section="guide">
+                    <span class="nav-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>                    PM-KUSUM Guide
+                </div>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html">← Back to Home</a>
+            </div>
+        </aside>
+
+        <!-- Main -->
+        <main class="main-content">
+            <div class="topbar">
+                <h2 id="page-title">Needs Assessment</h2>
+                <div class="topbar-right">
+                    <div class="user-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01"/></svg>                        Farmer User</div>
+                </div>
+            </div>
+
+            <div class="page-content">
+                <!-- ═══ NEEDS ASSESSMENT ═══ -->
+                <section id="sec-assessment">
+                    <!-- Hero Banner -->
+                    <div class="hero-banner mb-3">
+                        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1200&h=300&fit=crop&q=80" alt="Farmer with Solar Pump">
+                        <div class="hero-overlay" style="background:linear-gradient(135deg,rgba(217,119,6,.7),rgba(15,23,42,.5))">
+                            <h2>🌾 PM-KUSUM Energy Assessment</h2>
+                            <p>Discover the best solar solution for your farm — pumps, panels & subsidies</p>
+                        </div>
+                    </div>
+                    <div class="grid-2">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>🌾 PM-KUSUM Needs Assessment</h3>
+                            </div>
+                            <div class="card-body">
+                                <p class="text-sm text-gray mb-2">Answer a few questions about your farm and we'll recommend the best PM-KUSUM component for you.</p>
+                                <form id="assessment-form">
+                                    <div class="form-group">
+                                        <label>Your Region</label>
+                                        <select class="form-control" id="fa-region" required>
+                      <option value="">Loading regions…</option>
+                    </select>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label>Farm Size (acres)</label>
+                                            <input type="number" class="form-control" id="fa-farm-size" placeholder="e.g. 5" min="0.5" step="0.5" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Irrigation Source</label>
+                                            <select class="form-control" id="fa-irrigation">
+                        <option value="borewell">Borewell</option>
+                        <option value="canal">Canal</option>
+                        <option value="river">River</option>
+                        <option value="rainfed">Rainfed (No irrigation)</option>
+                      </select>
+                                        </div>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label>Current Pump Capacity (HP)</label>
+                                            <input type="number" class="form-control" id="fa-pump-hp" placeholder="e.g. 5" min="0" step="0.5">
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Electricity Availability (hrs/day)</label>
+                                            <input type="number" class="form-control" id="fa-elec-hours" placeholder="e.g. 8" min="0" max="24">
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Primary Crop</label>
+                                        <select class="form-control" id="fa-crop">
+                      <option value="wheat">Wheat</option>
+                      <option value="rice">Rice/Paddy</option>
+                      <option value="sugarcane">Sugarcane</option>
+                      <option value="cotton">Cotton</option>
+                      <option value="vegetables">Vegetables</option>
+                      <option value="fruits">Fruits/Orchards</option>
+                      <option value="pulses">Pulses</option>
+                      <option value="other">Other</option>
+                    </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>What are you interested in?</label>
+                                        <div class="checkbox-group">
+                                            <label><input type="checkbox" name="interest" value="solar_pump" checked> Solar Pump</label>
+                                            <label><input type="checkbox" name="interest" value="grid_solar"> Grid-Connected Solar</label>
+                                            <label><input type="checkbox" name="interest" value="feeder_solar"> Feeder-Level Solar</label>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn btn-accent w-full" style="margin-top:.5rem">
+                    🌾 Get My Assessment
+                  </button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Result Panel -->
+                        <div id="assessment-result-panel">
+                            <div class="card" style="height:100%;display:flex;align-items:center;justify-content:center">
+                                <div class="card-body text-center" style="padding:3rem">
+                                    <div style="font-size:4rem;margin-bottom:1rem">🌾</div>
+                                    <h3>Your Farm Energy Report</h3>
+                                    <p class="text-sm text-gray mt-1">Tell us about your farming needs and we'll match you with the right PM-KUSUM component and subsidy scheme.</p>
+                                    <div class="flex justify-center gap-2 mt-3" style="flex-wrap:wrap">
+                                        <div class="badge badge-warning">PM-KUSUM A</div>
+                                        <div class="badge badge-info">PM-KUSUM B</div>
+                                        <div class="badge badge-success">PM-KUSUM C</div>
+                                    </div>
+                                    <p class="text-xs text-gray mt-2">Component A: 10 GW solar plants<br>Component B: Standalone solar pumps<br>Component C: Solarise existing pumps</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ═══ SCHEME FINDER ═══ -->
+                <section id="sec-schemes" class="hidden">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>💰 Schemes for Farmers</h3>
+                        </div>
+                        <div class="card-body" id="farmer-schemes-list">
+                            <div class="loader-overlay">
+                                <div class="spinner"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ═══ VENDOR DIRECTORY ═══ -->
+                <section id="sec-vendors" class="hidden">
+                    <div class="card mb-3">
+                        <div class="card-header">
+                            <h3>🏪 Verified Vendor Directory</h3>
+                            <select class="form-control" id="vendor-region-filter" style="width:200px" onchange="loadVendors()">
+                <option value="">All Regions</option>
+              </select>
+                        </div>
+                    </div>
+                    <div class="grid-3" id="vendor-grid">
+                        <div class="loader-overlay" style="grid-column:1/-1">
+                            <div class="spinner"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ═══ DOCUMENT CHECKLIST ═══ -->
+                <section id="sec-checklist" class="hidden">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>✅ Document Checklist for PM-KUSUM Application</h3>
+                        </div>
+                        <div class="card-body">
+                            <div id="checklist-content"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ═══ PM-KUSUM GUIDE ═══ -->
+                <section id="sec-guide" class="hidden">
+                    <div class="card mb-2">
+                        <div class="card-header">
+                            <h3>📖 Understanding PM-KUSUM Scheme</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="text-sm mb-2">The Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan (PM-KUSUM) aims to provide energy security to farmers alongside honouring India's climate commitments.</p>
+
+                            <div class="grid-3 mb-3" style="margin-top:1.5rem">
+                                <div class="card" style="border-top:4px solid var(--accent)">
+                                    <div class="card-body text-center">
+                                        <h4 style="color:var(--accent)">Component A</h4>
+                                        <p class="text-sm text-gray mt-1">10 GW decentralised ground-mounted grid-connected solar power plants on barren/fallow land</p>
+                                        <div class="badge badge-warning mt-1">Up to 2 MW per plant</div>
+                                    </div>
+                                </div>
+                                <div class="card" style="border-top:4px solid var(--info)">
+                                    <div class="card-body text-center">
+                                        <h4 style="color:var(--info)">Component B</h4>
+                                        <p class="text-sm text-gray mt-1">Installation of 20 lakh standalone solar-powered agriculture pumps</p>
+                                        <div class="badge badge-info mt-1">Up to 7.5 HP pumps</div>
+                                    </div>
+                                </div>
+                                <div class="card" style="border-top:4px solid var(--success)">
+                                    <div class="card-body text-center">
+                                        <h4 style="color:var(--success)">Component C</h4>
+                                        <p class="text-sm text-gray mt-1">Solarisation of 15 lakh existing grid-connected agriculture pumps</p>
+                                        <div class="badge badge-success mt-1">Up to 7.5 HP capacity</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h4 class="mb-1">Subsidy Structure</h4>
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Component</th>
+                                        <th>Central Subsidy</th>
+                                        <th>State Subsidy</th>
+                                        <th>Farmer Share</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>A – Solar Plant</td>
+                                        <td>—</td>
+                                        <td>—</td>
+                                        <td>Investment-based PPA model</td>
+                                    </tr>
+                                    <tr>
+                                        <td>B – Solar Pump</td>
+                                        <td>30%</td>
+                                        <td>30%</td>
+                                        <td>40% (loan available)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>C – Solarise Pump</td>
+                                        <td>30%</td>
+                                        <td>30%</td>
+                                        <td>40% (loan available)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/farmer.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+
+</html>

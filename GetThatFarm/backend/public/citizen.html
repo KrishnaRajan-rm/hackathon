@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Portal — PowerPath AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div> Power<span>Path</span> AI</div>
+                <div class="role-label">Citizen Portal</div>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-section-title">Get Started</div>
+                <div class="nav-item active" data-section="recommend">
+                    <span class="nav-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></span>                    Solar Advisor
+                </div>
+                <div class="nav-item" data-section="schemes">
+                    <span class="nav-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>                    Browse Schemes
+                </div>
+                <div class="nav-section-title">My Journey</div>
+                <div class="nav-item" data-section="pathway">
+                    <span class="nav-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span>                    Action Pathway
+                </div>
+                <div class="nav-item" data-section="applications">
+                    <span class="nav-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg></span>                    My Applications
+                </div>
+                <div class="nav-section-title">Learn</div>
+                <div class="nav-item" data-section="learn">
+                    <span class="nav-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>                    How It Works
+                </div>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html">← Back to Home</a>
+            </div>
+        </aside>
+
+        <!-- Main -->
+        <main class="main-content">
+            <div class="topbar">
+                <h2 id="page-title">Solar Advisor</h2>
+                <div class="topbar-right">
+                    <div class="user-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>                        Citizen User</div>
+                </div>
+            </div>
+
+            <div class="page-content">
+                <!-- ═══ RECOMMENDATION SECTION ═══ -->
+                <section id="sec-recommend">
+                    <!-- Hero Banner -->
+                    <div class="hero-banner mb-3">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1200&h=300&fit=crop&q=80" alt="Solar Panels on Rooftop">
+                        <div class="hero-overlay">
+                            <h2>🏠 Your Solar Journey Starts Here</h2>
+                            <p>Get personalized recommendations powered by AI to maximize your savings</p>
+                        </div>
+                    </div>
+                    <div class="grid-2">
+                        <!-- Form -->
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>☀️ Get Your Personalized Solar Recommendation</h3>
+                            </div>
+                            <div class="card-body">
+                                <p class="text-sm text-gray mb-2">Tell us about your energy needs and we'll find the best solar solution with subsidies for you.</p>
+                                <form id="reco-form">
+                                    <div class="form-group">
+                                        <label>Your Region</label>
+                                        <select class="form-control" id="reco-region" required>
+                      <option value="">Loading regions…</option>
+                    </select>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label>Monthly Electricity Bill (₹)</label>
+                                            <input type="number" class="form-control" id="reco-bill" placeholder="e.g. 2500" min="100" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Roof Area (sq ft)</label>
+                                            <input type="number" class="form-control" id="reco-roof" placeholder="e.g. 500" min="50" required>
+                                        </div>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label>Monthly Consumption (kWh)</label>
+                                            <input type="number" class="form-control" id="reco-consumption" placeholder="e.g. 350" min="10" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Budget Range (₹)</label>
+                                            <select class="form-control" id="reco-budget">
+                        <option value="100000">Up to ₹1,00,000</option>
+                        <option value="200000" selected>Up to ₹2,00,000</option>
+                        <option value="500000">Up to ₹5,00,000</option>
+                        <option value="1000000">Up to ₹10,00,000</option>
+                      </select>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Property Type</label>
+                                        <div class="checkbox-group">
+                                            <label><input type="radio" name="property" value="residential" checked> Residential</label>
+                                            <label><input type="radio" name="property" value="commercial"> Commercial</label>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-full" style="margin-top:.5rem">
+                    ⚡ Get My Recommendation
+                  </button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Result / Info -->
+                        <div id="reco-result-panel">
+                            <div class="card" style="height:100%;display:flex;align-items:center;justify-content:center">
+                                <div class="card-body text-center" style="padding:3rem">
+                                    <div style="font-size:4rem;margin-bottom:1rem">☀️</div>
+                                    <h3>Your Solar Report</h3>
+                                    <p class="text-sm text-gray mt-1">Fill out the form on the left and we'll calculate your personalized recommendation with subsidy matching.</p>
+                                    <div class="flex justify-center gap-2 mt-3" style="flex-wrap:wrap">
+                                        <div class="badge badge-teal">AI-Powered Analysis</div>
+                                        <div class="badge badge-success">Subsidy Matching</div>
+                                        <div class="badge badge-info">ROI Calculator</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ═══ SCHEMES BROWSER ═══ -->
+                <section id="sec-schemes" class="hidden">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>💰 Available Subsidy Schemes</h3>
+                            <select class="form-control" id="scheme-filter" style="width:180px" onchange="loadCitizenSchemes()">
+                <option value="">All Schemes</option>
+                <option value="citizen">For Citizens</option>
+                <option value="all">Universal</option>
+              </select>
+                        </div>
+                        <div class="card-body" id="schemes-list">
+                            <div class="loader-overlay">
+                                <div class="spinner"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ═══ ACTION PATHWAY ═══ -->
+                <section id="sec-pathway" class="hidden">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>🛤️ Your Solar Journey — Action Pathway</h3>
+                        </div>
+                        <div class="card-body" id="pathway-content">
+                            <div class="loader-overlay">
+                                <div class="spinner"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ═══ MY APPLICATIONS ═══ -->
+                <section id="sec-applications" class="hidden">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>📋 My Applications</h3>
+                        </div>
+                        <div class="card-body" style="overflow-x:auto" id="my-apps-content">
+                            <div class="loader-overlay">
+                                <div class="spinner"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ═══ HOW IT WORKS ═══ -->
+                <section id="sec-learn" class="hidden">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>📚 How Rooftop Solar Works</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="stepper">
+                                <div class="step-item completed">
+                                    <div class="step-dot">1</div>
+                                    <div class="step-text">
+                                        <h4>Assess Your Needs</h4>
+                                        <p class="step-desc">Check your monthly electricity consumption and roof area. Use our Solar Advisor tool to get personalized recommendations.</p>
+                                    </div>
+                                </div>
+                                <div class="step-item completed">
+                                    <div class="step-dot">2</div>
+                                    <div class="step-text">
+                                        <h4>Choose the Right Scheme</h4>
+                                        <p class="step-desc">Under PM Surya Ghar, residential consumers can get up to 40% subsidy for systems up to 3 kW, and 20% for 3-10 kW capacity.</p>
+                                    </div>
+                                </div>
+                                <div class="step-item active">
+                                    <div class="step-dot">3</div>
+                                    <div class="step-text">
+                                        <h4>Apply Through Portal</h4>
+                                        <p class="step-desc">Register on the national portal, submit documents (electricity bill, Aadhaar, bank details), and select a verified vendor.</p>
+                                    </div>
+                                </div>
+                                <div class="step-item upcoming">
+                                    <div class="step-dot">4</div>
+                                    <div class="step-text">
+                                        <h4>Installation & Inspection</h4>
+                                        <p class="step-desc">Vendor installs the solar system. DISCOM conducts technical inspection and installs a net meter.</p>
+                                    </div>
+                                </div>
+                                <div class="step-item upcoming">
+                                    <div class="step-dot">5</div>
+                                    <div class="step-text">
+                                        <h4>Start Saving</h4>
+                                        <p class="step-desc">Subsidy is credited directly to your bank account. Start generating clean energy and earn through net metering!</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/citizen.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+
+</html>
